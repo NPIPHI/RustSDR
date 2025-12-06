@@ -1,0 +1,16 @@
+[package]
+name = "DSP"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+wgpu = "27"
+anyhow = "1.0"
+pollster = "0.4"
+winit = "0.30"
+log = "0.4"
+env_logger = "0.11"
+bytemuck = {  version = "1.24", features = ["derive"] }
+rustfft = "6.4.1"
+num-complex = "0.4.6"
+rusb = "0.9"
